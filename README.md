@@ -580,3 +580,23 @@ You now have a **production-ready, professional enterprise dashboard** with:
 **Company:** Addison Industrial  
 **Version:** 1.0  
 **Created:** 2025
+
+
+
+
+
+
+
+
+
+<img width="1882" height="1056" alt="image" src="https://github.com/user-attachments/assets/c05fb2d3-fc88-442a-8c3b-6fdc224712b4" />
+<img width="1898" height="1058" alt="image" src="https://github.com/user-attachments/assets/16cc4b12-b65f-4aa5-a38b-6ed585ea1a36" />
+<img width="1890" height="977" alt="image" src="https://github.com/user-attachments/assets/ee4e82d5-1acc-4989-98f4-741f08b91894" />
+<img width="1893" height="1055" alt="image" src="https://github.com/user-attachments/assets/66b0fbd3-5b13-42ca-b10c-a97145a702b7" />
+<img width="1883" height="1060" alt="image" src="https://github.com/user-attachments/assets/2b21a136-91d9-455f-a87d-5b5bcc4177d3" />
+<img width="1898" height="1056" alt="image" src="https://github.com/user-attachments/assets/60c5f0d4-059e-42cf-9d57-86a7b930873a" />
+
+
+
+
+
